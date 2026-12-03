@@ -6,6 +6,7 @@ Esta bitácora **hace de declaración de uso de IA** del módulo.
 | Fecha | Agente y modelo | Qué se pidió y qué decidí yo | Dónde quedó |
 |---|---|---|---|
 | 2026-12-03 | Claude Code (Anthropic) | Traer los agentes 0.4.0 desde el material del curso; la persona pidió el cambio | `.opencode/`, `asistenciaIA/`, `AGENTS.md` |
+| 2026-12-03 | Claude Code (Anthropic) | Traer los agentes 0.4.1: ningún Pull Request espera aprobación; la persona lo decidió | `.opencode/` |
 
 ## Filas anteriores (formato antiguo, hasta el 2026-11-19)
 

@@ -15,6 +15,13 @@ Mientras la versión empiece por `0.`, la pieza está en prueba y puede cambiar 
 
 (vacío)
 
+## 2026-12-03 · sin aprobación previa
+
+Conjunto 0.4.0 → **0.4.1**. Ningún Pull Request espera la aprobación del tutor.
+
+- **Cambiado** skill `entrega-con-git` 0.1.0 → **0.2.0** (MENOR): se integra sin esperar; avisa de claves y datos personales.
+- **Corregido** skill `diagnostico-de-pendientes` 0.1.0 → **0.1.1**: ya no habla de *Approve*.
+
 ## 2026-12-03 · completar lo que falta (H1 y diseño)
 
 Conjunto 0.3.0 → **0.4.0**. Los agentes miran lo que ya tienes, dicen qué falta y acompañan en H1 y en el diseño.
