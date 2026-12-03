@@ -5,7 +5,7 @@ description: "Valida la ESTRUCTURA del trabajo de una semana entera (ficheros, a
 
 # validar-estructura-semanal
 
-**Versión:** 0.3.0 · **Estado:** probado en 2.2.6 (2 pruebas, de la versión 0.1.0); la semana 2 solo está probada con el script
+**Versión:** 0.4.0 · **Estado:** probado en 2.2.6 (simulación del 2026-12-03), semana 4
 
 ## Objetivo
 
@@ -19,6 +19,8 @@ Cada semana tiene un fichero en `references/`, junto a esta skill:
 |---|---|
 | 1 | `references/semana-01.json` |
 | 2 | `references/semana-02.json` (pasos 5-8, `docs/registro-tutoria.md` y `docs/publicacion-y-privacidad.md`) |
+| 3 | `references/semana-03.json` (D1 a D5, `docs/02-diseno.md`) |
+| 4 | `references/semana-04.json` (D6 a D12) |
 
 **Lee el JSON de la semana** (ruta base: la carpeta de esta skill) y aplica **exactamente** sus controles. Esos mismos controles los ejecuta el script `scripts/validar_estructura.py` del profesor, así que tus resultados deben coincidir con los suyos.
 
@@ -45,12 +47,12 @@ Cada semana tiene un fichero en `references/`, junto a esta skill:
 
 ## Procedimiento
 
-1. Pregunta **qué semana** (si no lo dice, usa la más reciente que haya en `references/`).
+1. Usa la semana que diga la persona. Si no la dice, **pregúntala**. Si le faltan semanas anteriores, dilo: puede validar cualquiera.
 2. Lee el JSON y los ficheros que cita (solo lectura).
 3. Para **cada control**: ✅ si lo ves, ❌ si no está, ❓ si no puedes comprobarlo. Cita **`fichero:línea`** en los ❌.
 4. Resume en dos líneas: «Mínimo: cumple / no cumple (n controles)» y «Completo: …».
 5. Termina con **una sola acción**: el ❌ más importante, el primero por orden de pasos.
-6. Sugiere dejar constancia en `asistenciaIA/bitacora.md` (agente `documentador`, `/bitacora`).
+6. Sugiere dejar constancia en `asistenciaIA/bitacora.md` solo si hubo algo importante (agente `auditoria`, `/auditar`).
 
 ## Notas de la semana 2
 

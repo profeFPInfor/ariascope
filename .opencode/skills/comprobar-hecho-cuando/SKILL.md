@@ -1,11 +1,11 @@
 ---
 name: comprobar-hecho-cuando
-description: "Comprueba la ESTRUCTURA de un paso de H1 contra su «Hecho cuando» y responde ✅ / ❌ / ❓ por casilla, con la línea del fichero que lo prueba. Úsala cuando la persona pida «comprobar el paso», «¿está hecho?» o «revisar mi paso». No califica."
+description: "Comprueba la ESTRUCTURA de un paso (H1 0 a 8 o diseño D1 a D12) contra su «Hecho cuando» y responde ✅ / ❌ / ❓ por casilla, con la línea del fichero que lo prueba. Úsala cuando la persona pida «comprobar el paso», «¿está hecho?» o «revisar mi paso». No califica."
 ---
 
 # comprobar-hecho-cuando
 
-**Versión:** 0.2.1 · **Estado:** probado en 2.2.6 (2 simulaciones el 2026-11-19, la 2.ª con esta versión)
+**Versión:** 0.3.0 · **Estado:** no probado
 
 ## Objetivo
 
@@ -25,6 +25,10 @@ Decir, casilla a casilla, **qué se cumple y qué falta** de un paso. Comprueba 
 | 6 | `docs/01-analisis.md` §5 y §6 | obligaciones fiscales, laborales y de prevención, cada una con norma, enlace y estado · ≥ 1 ayuda con convocatoria enlazada · quién puede pedirla, qué cubre, importe, plazo y abierta/cerrada · lo que no pude comprobar |
 | 7 | `docs/01-analisis.md` §7 y §8 | 7 fases con fecha · 3 hitos · 1-3 tareas por fase con responsable · glosario de 5 términos |
 | 8 | `docs/01b-sota.md` §5 | 3-5 líneas · qué no cubre ≥ 1 solución de su tabla · qué aporta el proyecto · reconoce dónde otras son mejores |
+
+## Pasos del diseño (D1 a D12)
+
+Para D1 a D5 usa la lista «Hecho cuando» de `diseno-informacion-y-alcance`; para D6 a D12, la de `diseno-recursos-y-calidad`. El fichero es `docs/02-diseno.md`. Plantilla sin cambiar (`[RELLENAR`, `[nombre]`, «Semana del 3-dic») es ❌.
 
 ## Procedimiento
 

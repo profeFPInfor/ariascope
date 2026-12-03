@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Reglas de este proyecto para cualquier agente de OpenCode. Versión: 0.1.0.
+Reglas de este proyecto para cualquier agente de OpenCode. Versión: 0.2.0.
 
 ## Proyecto
 
@@ -19,8 +19,9 @@ AriaScope: herramienta de línea de comandos de código abierto que analiza la a
 
 ## Dónde está cada cosa
 
-- `docs/00-documentoInicio.md`, `docs/01-analisis.md`, `docs/01b-sota.md`: documentación del proyecto.
+- `docs/00-documentoInicio.md`, `docs/01-analisis.md`, `docs/01b-sota.md`, `docs/02-diseno.md` (cuando exista): documentación del proyecto.
+- `docs/agentes/`: documentación de los agentes y skills propios (los que empiezan por `mi-`).
 - `.opencode/`: agentes, skills y comandos, con versión (ver `.opencode/README.md`, `MANIFIESTO.md` y `CHANGELOG.md`).
 - `opencode.jsonc`: permisos, modelo y agente por defecto.
-- `asistenciaIA/`: bitácora del trabajo de los agentes, esquema de agentes de cada momento, documentación y diagramas. **El uso de IA que acaba en el proyecto se anota ahí, una fila por tarea.**
+- `asistenciaIA/`: bitácora del trabajo de los agentes, esquema de agentes de cada momento, documentación y diagramas. **Lo importante del uso de IA se anota ahí (`/auditar`).**
 - `scripts/validar_estructura.py`: valida la estructura de la semana con la misma especificación que usa la skill `validar-estructura-semanal`.
