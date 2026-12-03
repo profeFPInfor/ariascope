@@ -1,11 +1,11 @@
 ---
 name: entrega-con-git
-description: "Acompaña, paso a paso, a subir el trabajo con rama, commit, push, Pull Request, revisión del tutor, merge y tag de hito. Úsala cuando diga «rama», «Pull Request», «PR», «merge», «Approve», «tag», «h1», «h2», «entregar» o «cómo lo subo». No ejecuta nada que escriba: lo hace la persona."
+description: "Acompaña, paso a paso, a subir el trabajo con rama, commit, push, Pull Request, merge y tag de hito. Úsala cuando diga «rama», «Pull Request», «PR», «merge», «tag», «h1», «h2», «entregar» o «cómo lo subo». No ejecuta nada que escriba: lo hace la persona."
 ---
 
 # entrega-con-git
 
-**Versión:** 0.1.0 · **Estado:** no probado
+**Versión:** 0.2.0 · **Estado:** no probado
 
 Guías del curso: Git y GitHub (`docs/guiaProyecto/00-fundamentos/01-git-y-github.md`) y entrega de hito (`docs/guiaProyecto/entrega-de-hito.md`).
 
@@ -21,23 +21,19 @@ Guías del curso: Git y GitHub (`docs/guiaProyecto/00-fundamentos/01-git-y-githu
 | 2 | Commit con mensaje `docs: …` | El cambio en el historial |
 | 3 | Push (Publish branch) | La rama en GitHub |
 | 4 | Pull Request hacia `main` | La página del PR |
-| 5 | Si toca esperar: en **Reviewers**, elegir `profeFPInfor` | Su nombre como revisor |
-| 6 | Merge (con *Approve* si tocaba esperar) | PR «Merged» |
-| 7 | En un hito: tag (`h1`, `h2`) sobre el commit de `main` ya integrado, subirlo y mandar el hash por correo | El tag en GitHub |
+| 5 | Repasar los cambios (sin claves ni datos personales) y hacer **merge commit** | PR «Merged» |
+| 6 | En un hito: tag (`h1`, `h2`) sobre el commit de `main` ya integrado, subirlo y mandar el hash por correo | El tag en GitHub |
 
-## Cuándo esperar el *Approve* antes del merge
+## Quién integra
 
-Primer Pull Request, una entrega, seguridad, claves, datos personales, despliegue y configuración del repositorio. Desde el **14-ene-2027**, todos. El resto lo integra ella.
-
-**Excepción:** actualizar los agentes del curso copiando su ZIP, **sin cambiar nada**, lo integra ella (salvo que sea su primer Pull Request o ya sea 14-ene). Cambiar a mano `.opencode/` o crear piezas propias sí es configuración.
+Ella. **Ningún Pull Request espera aprobación.** El tutor revisa el trabajo después y manda mejoras. Si quiere que mire algo antes, que se lo pida.
 
 La única excepción a «rama y PR» es el ZIP semanal, cuando su README dice que se suba a `main`. El de la semana 4 solo se copia.
 
 ## Errores que debes cazar
 
+- **Clave, contraseña o dato personal en los cambios:** que no haga merge ni push. Si ya está subido, que escriba al tutor sin copiar el dato.
 - Tag puesto en una rama o en un commit anterior al merge.
-- Merge de una entrega sin *Approve*.
-- PR sin revisor.
 - **Si un tag ya existe y está mal: no lo borra ni lo mueve ella.** Que escriba al tutor.
 
 ## Reglas

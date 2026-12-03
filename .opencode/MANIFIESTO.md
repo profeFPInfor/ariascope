@@ -3,17 +3,17 @@
 Agentes, skills y comandos de este proyecto, cada uno con **su** versión ([SemVer](https://semver.org/lang/es/) `X.Y.Z`).
 La versión de cada pieza está en la propia pieza (línea «Versión: X.Y.Z»); esta tabla debe coincidir. Qué cambia en cada versión: [CHANGELOG.md](CHANGELOG.md).
 
-**Versión del conjunto:** 0.4.0 · **OpenCode:** 2.x (probado con 2.2.6)
+**Versión del conjunto:** 0.4.1 · **OpenCode:** 2.x (probado con 2.2.6)
 
 | Tipo | Nombre | Versión | Estado | Para qué |
 |---|---|---|---|---|
 | agente | guia | 0.5.0 | probado en 2.2.6 (simulación parcial del 2026-12-03) | Mira lo que tienes y lo que falta y te acompaña en H1 (0 a 8) y en el diseño (D1 a D12). Solo lectura |
 | agente | documentador | 0.4.0 | probado en 2.2.6 (simulación parcial del 2026-12-03) | Da forma a lo que tú aportas, también en el diseño; escribe en `docs/` y `README.md` solo si lo confirmas |
 | agente | auditoria | 0.1.0 | no probado | auditorIA: decide qué usos de IA merecen anotarse y los escribe en `asistenciaIA/bitacora.md` (solo ahí) |
-| skill | diagnostico-de-pendientes | 0.1.0 | probado en 2.2.6 (simulación parcial del 2026-12-03) | Qué está hecho, qué falta y cuál es el siguiente paso |
+| skill | diagnostico-de-pendientes | 0.1.1 | probado en 2.2.6 (simulación parcial del 2026-12-03) | Qué está hecho, qué falta y cuál es el siguiente paso |
 | skill | diseno-informacion-y-alcance | 0.1.0 | probado en 2.2.6 (simulación parcial del 2026-12-03) | Pasos D1 a D5 del diseño |
 | skill | diseno-recursos-y-calidad | 0.1.0 | probado en 2.2.6 (simulación parcial del 2026-12-03) | Pasos D6 a D12 del diseño |
-| skill | entrega-con-git | 0.1.0 | no probado | Rama, Pull Request, revisión, merge y tag |
+| skill | entrega-con-git | 0.2.0 | no probado | Rama, Pull Request, merge y tag |
 | skill | documentar-agente | 0.1.0 | no probado | Documenta las piezas que crea la persona |
 | skill | crear-repositorio | 0.2.1 | probado en 2.2.6 (1 prueba, de la versión 0.1.0) | Paso 0: repositorio público, README y los tres documentos |
 | skill | documento-inicio | 0.1.0 | no probado | Aclarar la idea y rellenar `00-documentoInicio.md` |

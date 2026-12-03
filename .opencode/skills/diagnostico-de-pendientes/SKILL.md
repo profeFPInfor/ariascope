@@ -5,7 +5,7 @@ description: "Lee el repositorio de la persona, dice qué pasos de H1 y del dise
 
 # diagnostico-de-pendientes
 
-**Versión:** 0.1.0 · **Estado:** probado en 2.2.6 (simulación del 2026-12-03)
+**Versión:** 0.1.1 · **Estado:** probado en 2.2.6 (simulación del 2026-12-03)
 
 ## Objetivo
 
@@ -56,7 +56,7 @@ No afirmes fechas de revisión ni cosas que el tutor haya hecho: no las ves.
 Además mira: ¿hay fila de esta semana en `docs/registro-tutoria.md`? ¿Hay filas propias en la bitácora?
 
 - **Tag `h1`:** ejecuta `git tag --list`. Que salga no prueba que esté subido ni entregado: eso es ❓.
-- **Pull Request, *Approve* y correo con el hash:** siempre ❓. Pregunta.
+- **Pull Request integrado en GitHub y correo con el hash:** siempre ❓. Pregunta.
 - Si no existe `docs/02-diseno.md`: falta el ZIP de la semana 3. Si le faltan los apartados 5 a 9 desarrollados: falta copiar los del ZIP de la semana 4.
 
 ## 3. Ordena lo que falta
