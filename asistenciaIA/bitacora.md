@@ -1,6 +1,13 @@
 # Bitácora de uso de IA
 
-Aquí anotas cuándo has usado IA para algo que **acaba en tu proyecto**. **Una fila por tarea**, no por cada pregunta. No hace falta apuntar consultas sueltas ni pruebas que no cambian nada. Si no sabes algo, escribe «pendiente».
+Aquí queda anotado **lo importante** del uso de IA: lo decide el agente `auditoria` (`/auditar`), no tú una a una. **Se anota** si la IA produjo o cambió algo que entregas, apoyó una decisión o aportó un dato externo. **No se anota** una duda suelta, ayuda de Git o de instalación, ni correcciones menores. **Máximo 5 filas por semana.** Si no sabes algo, escribe «pendiente».
+Esta bitácora **hace de declaración de uso de IA** del módulo.
+
+| Fecha | Agente y modelo | Qué se pidió y qué decidí yo | Dónde quedó |
+|---|---|---|---|
+| 2026-12-03 | Claude Code (Anthropic) | Traer los agentes 0.4.0 desde el material del curso; la persona pidió el cambio | `.opencode/`, `asistenciaIA/`, `AGENTS.md` |
+
+## Filas anteriores (formato antiguo, hasta el 2026-11-19)
 
 | Fecha | Agente y modelo | Qué pediste | Qué aceptaste o cambiaste |
 |---|---|---|---|

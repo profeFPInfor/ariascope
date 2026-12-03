@@ -15,6 +15,30 @@ Mientras la versión empiece por `0.`, la pieza está en prueba y puede cambiar 
 
 (vacío)
 
+## 2026-12-03 · completar lo que falta (H1 y diseño)
+
+Conjunto 0.3.0 → **0.4.0**. Los agentes miran lo que ya tienes, dicen qué falta y acompañan en H1 y en el diseño.
+
+- **Añadido** skills `diagnostico-de-pendientes` 0.1.0, `diseno-informacion-y-alcance` 0.1.0, `diseno-recursos-y-calidad` 0.1.0 y `entrega-con-git` 0.1.0.
+- **Añadido** comando `pendiente` 0.1.0.
+- **Cambiado** `AGENTS.md` 0.2.0 (diseño y `docs/agentes/`) y el esquema de agentes; foto `asistenciaIA/esquemas/semana-04.md`.
+- **Añadido** skill `documentar-agente` 0.1.0 y comando `documentar-agente` 0.1.0; el `documentador` documenta las piezas propias en `docs/agentes/`.
+- **Probado** en OpenCode 2.2.6 con `opencode/deepseek-v4.1-flash-free` sobre un proyecto ficticio (pocas ejecuciones): diagnóstico, D2, D6, validar la semana 4, retomar el paso 5 y un tag mal puesto. Sin probar: `entrega-con-git` en un flujo completo, D10 y la escritura del `documentador`.
+- **Añadido** especificaciones `semana-03.json` (0.1.0) y `semana-04.json` (0.1.0).
+- **Cambiado** `guia` 0.4.0 → **0.5.0** (MENOR): empieza por el diagnóstico, cubre D1 a D12 y puede leer tags y la rama actual.
+- **Cambiado** `documentador` 0.3.0 → **0.4.0** (MENOR): cubre `docs/02-diseno.md` y completa pendientes.
+- **Cambiado** skills `comprobar-hecho-cuando` 0.2.1 → **0.3.0** y `validar-estructura-semanal` 0.3.0 → **0.4.0** (MENOR): diseño y semanas 3 y 4. Corregido: la bitácora la anota `auditoria`.
+- **Cambiado** comandos `paso` y `comprobar` 0.2.0 → **0.3.0**, y `validar` 0.2.0 → **0.3.0** (MENOR).
+
+## 2026-11-20 · auditorIA y bitácora simplificada
+
+Conjunto 0.2.2 → **0.3.0**. Un agente nuevo, `auditoria` (auditorIA), es el responsable de la bitácora: mira qué ficheros han cambiado, **selecciona** lo importante (máximo 5 filas por semana) y lo anota en `asistenciaIA/bitacora.md`, el único fichero donde puede escribir. No hay revisión humana. **Sin probar** con un modelo; los permisos y el registro de comandos sí se comprobaron con `opencode debug agents` (2.2.6).
+
+- **Añadido** agente `auditoria` 0.1.0 y comando `auditar` 0.1.0.
+- **Cambiado** `documentador` 0.2.3 → **0.3.0** (MENOR): ya no escribe en `asistenciaIA/`; remite a `/auditar`.
+- **Cambiado** `guia` 0.3.2 → **0.4.0** (MENOR): remite a `auditoria` para la bitácora.
+- **Cambiado** comando `bitacora` 0.1.1 → **0.2.0** (MENOR): es un alias de `/auditar`.
+
 ## 2026-11-19 · bitácora más sencilla
 
 Conjunto 0.2.1 → **0.2.2**. La bitácora pasa de 6 a 4 columnas (fecha, agente y modelo, qué pediste, qué aceptaste) y se anota **una fila por tarea**, solo lo que acaba en el proyecto. Se quita la columna «Revisión humana» y «Dónde quedó». **Sin probar** con un modelo.
